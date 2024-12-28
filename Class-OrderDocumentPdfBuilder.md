@@ -1,0 +1,74 @@
+## Summary
+
+Class representing the facillity adding XML data from OrderDocumentBuilder<br/>to an existing PDF with conversion to PDF/A
+
+## Methods
+
+### fromPdfFile <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
+
+#### Summary
+
+_No summary available._
+
+#### Signature
+
+```php
+public static function fromPdfFile(
+  horstoeko\orderx\OrderDocumentBuilder $documentBuilder,
+  string $pdfFileName,
+): void
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| documentBuilder | horstoeko\orderx\OrderDocumentBuilder | :x: |
+| pdfFileName | string | :x: |
+
+### fromPdfString <span style="color: white; background-color: blue; padding: 0.2em 0.5em; border-radius: 0.2em; font-size: .8rem">``[static]``</span>
+
+#### Summary
+
+_No summary available._
+
+#### Signature
+
+```php
+public static function fromPdfString(
+  horstoeko\orderx\OrderDocumentBuilder $documentBuilder,
+  string $pdfContent,
+): void
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| documentBuilder | horstoeko\orderx\OrderDocumentBuilder | :x: |
+| pdfContent | string | :x: |
+
+### __construct
+
+#### Summary
+
+_Constructor_
+
+#### Signature
+
+```php
+public function __construct(horstoeko\orderx\OrderDocumentBuilder $documentBuilder, string $pdfData): void
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| documentBuilder | horstoeko\orderx\OrderDocumentBuilder | :x: | <br/>The instance of the document builder. Needed to get the XML data
+| pdfData | string | :x: | <br/>The full filename or a string containing the binary pdf data. This<br/>is the original PDF (e.g. created by a ERP system)

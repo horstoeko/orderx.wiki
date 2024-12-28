@@ -1,0 +1,145 @@
+## Summary
+
+Class representing the validator against XSD for documents
+
+## Methods
+
+### __construct
+
+#### Summary
+
+_Constructor_
+
+#### Signature
+
+```php
+public function __construct(horstoeko\orderx\OrderDocument $document): void
+{
+}
+
+```
+#### Parameters
+
+| Name | Type | Allows Null | Description
+| :------ | :------ | :-----: | :------
+| document | horstoeko\orderx\OrderDocument | :x: |
+
+### validate
+
+#### Summary
+
+_Perform validation of document_
+
+#### Signature
+
+```php
+public function validate(): \OrderXsdValidator
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __\OrderXsdValidator__
+
+### validationPased
+
+> [!CAUTION]
+> Deprecated 1.0.23 Use hasNoValidationErrors instead
+
+#### Summary
+
+_Returns true if validation passed otherwise false_
+
+#### Signature
+
+```php
+public function validationPased(): bool
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __bool__
+
+### validationFailed
+
+> [!CAUTION]
+> Deprecated 1.0.23 Use hasValidationErrors instead
+
+#### Summary
+
+_Returns true if validation failed otherwise false_
+
+#### Signature
+
+```php
+public function validationFailed(): bool
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __bool__
+
+### hasNoValidationErrors
+
+#### Summary
+
+_Returns true if validation passed otherwise false_
+
+#### Signature
+
+```php
+public function hasNoValidationErrors(): bool
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __bool__
+
+### hasValidationErrors
+
+#### Summary
+
+_Returns true if validation errors are present otherwise false_
+
+#### Signature
+
+```php
+public function hasValidationErrors(): bool
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __bool__
+
+### validationErrors
+
+#### Summary
+
+_Returns an array of all validation errors_
+
+#### Signature
+
+```php
+public function validationErrors(): array
+{
+}
+
+```
+
+#### Returns
+
+Returns a value of type __array__
